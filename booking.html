@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Nagpure Decor & Events — Booking</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="brand">
+      <a href="index.html" class="logo" title="Upload your logo JPG/PNG by replacing this image">
+        <!-- Replace the placeholder below with your logo file in /assets/images/logo.png -->
+        <img src="assets/images/logo.png" alt="Nagpure Decor & Events Logo" onerror="this.style.display='none'">
+      </a>
+      <div class="brand-name">NAGPURE DECOR & EVENTS</div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h2>Booking & Quote Request</h2>
+      
+
+      <!-- HOW TO EMAIL TO GMAIL:
+           1) Formspree: create a form at https://formspree.io/forms and copy your endpoint like https://formspree.io/f/xxxxxxx
+           2) Put it in data-formspree below. (We also set action to mailto for fallback if JS disabled.) -->
+
+      <form id="booking-form"
+            class="form"
+            data-formspree="https://formspree.io/f/mdklkkoa"
+            action="mailto:krishnanagpure363@gmail.com"
+            method="POST">
+        <div class="row">
+          <input name="name" required placeholder="Your Name"/>
+          <input name="email" type="email" required placeholder="Your Email"/>
+        </div>
+        <div class="row">
+          <input name="phone" required placeholder="Phone / WhatsApp"/>
+          <select name="event_type" required>
+            <option value="">Event Type</option>
+            <option>Wedding</option>
+            <option>Birthday</option>
+            <option>Grahapravesh</option>
+            <option>Corporate/Event</option>
+          </select>
+        </div>
+        <div class="row">
+          <input name="city" placeholder="City / Venue"/>
+          <input name="date" type="date" required/>
+        </div>
+        <div class="row">
+          <select name="guests">
+            <option value="">Guests</option>
+            <option>0–100</option><option>100–300</option><option>300–600</option><option>600+</option>
+          </select>
+          <select name="budget">
+            <option value="">Budget Range</option>
+            <option>Under ₹50k</option><option>₹50k–₹1.5L</option><option>₹1.5L–₹3L</option><option>₹3L+</option>
+          </select>
+        </div>
+        <textarea name="message" rows="5" placeholder="Describe your theme, colors, inspiration links…"></textarea>
+        <button class="btn btn-primary" type="submit">Send Booking Request</button>
+        
+      </form>
+    </div>
+  </section>
+  
+  <footer>
+    © <span id="year"></span> Nagpure Decor & Events •
+    <a href="mailto:krishnanagpure363@gmail.com">krishnanagpure363@gmail.com</a> •
+    <a href="https://wa.me/919322892619" target="_blank" rel="noopener"> WhatsApp Us •</a>
+    <a href="https://www.instagram.com/stacked.io" target="_blank" rel="noopener">  Designed By Stacked.io •</a>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

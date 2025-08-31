@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Nagpure Decor & Events — Home</title>
+  <link rel="preload" as="video" href="assets/video/hero.mp4" type="video/mp4">
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="brand">
+      <a href="index.html" class="logo" >
+        <!-- Replace the placeholder below with your logo file in /assets/images/logo.png -->
+        <img src="assets/images/logo.png" alt="Nagpure Decor & Events Logo" onerror="this.style.display='none'">
+      </a>
+      <div class="brand-name">NAGPURE DECOR & EVENTS</div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <!-- Replace 'assets/video/hero.mp4' with your own background video file -->
+    <video id="bgVideo" autoplay muted loop playsinline poster="assets/images/hero-poster.jpg">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+      <!-- Optional: <source src="assets/video/hero.webm" type="video/webm"> -->
+    </video>
+    <div class="content">
+      <h1 style="font-size:64px; margin:0;">Elegant decor that transforms moments into memories</h1>
+      <p class="lead">Weddings • Birthdays • Grahapravesh • Corporate Events — crafted end‑to‑end by our expert team.</p>
+      <div class="badges">
+        <span>200+ events</span><span>4.9★ reviews</span><span>Gondia</span>
+      </div>
+      <div class="cta">
+        <a class="btn btn-primary" href="booking.html">Get a Free Quote</a>
+        <a class="btn btn-outline" href="gallery.html">View Our Work</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section alt" id="services">
+    <div class="container">
+      <h2>What we do</h2>
+      <p class="lead">From concept to cleanup — décor, lighting, florals, stage, backdrops, and more.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="thumb" style="background-image: url('assets/images/wedding.jpeg'); background-size: cover;"></div>
+          <h3>Weddings & Receptions</h3>
+          <p>Royal themes, pastel palettes, mandap & stage, seating, varmala setups, and photobooths.</p>
+        </div>
+        <div class="card">
+          <div class="thumb" style="background-image: url('assets/images/birthday.jpeg'); background-size: cover;"></div>
+          <h3>Birthday & Private Parties</h3>
+          <p>Theme décor, balloon art, neon backdrops, dessert counters, entry arches, and more.</p>
+        </div>
+        <div class="card">
+          <div class="thumb" style="background-image: url('assets/images/corporate.jpeg'); background-size: cover;"></div>
+          <h3>Corporate & Cultural Events</h3>
+          <p>Annual days, launches, festive décor, stage production, and AV coordination.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      <p class="lead">A glimpse of our craft. See more in the Gallery.</p>
+      <!--<div class="grid-3">
+        <div class="card"><div class="thumb"> background-size: cover;"></div><h3>Royal Wedding, Pune</h3><p>Gold & maroon palette with floral arches.</p></div>
+        <div class="card"><div class="thumb"></div><h3>Grahapravesh, Nagpur</h3><p>Traditional marigold & rangoli theme.</p></div>
+        <div class="card"><div class="thumb"></div><h3>Corporate Launch</h3><p>Minimal stage with LED wall & uplights.</p></div>
+      </div>
+      <div style="margin-top:20px;">
+        <a class="btn btn-primary" href="gallery.html">Explore Gallery</a>
+      </div>
+    </div>-->
+    <div class="grid-3">
+        <div class="card">
+          <div class="thumb" style="background-image: url('assets/images/wed1.jpeg'); background-size: cover;"></div>
+          <h3> Royal Wedding</h3>
+          <p>Royal themes, pastel palettes, mandap & stage, seating, varmala setups, and photobooths.</p>
+        </div>
+        <div class="card">
+          <div class="thumb" style="background-image: url('assets/images/grah1.jpeg'); background-size: cover;"></div>
+          <h3>Grahapravesh</h3>
+          <p>Theme décor, balloon art, neon backdrops, dessert counters, entry arches, and more.</p>
+        </div>
+        <div class="card">
+          <div class="thumb" style="background-image: url('assets/images/corp1.jpeg'); background-size: cover;"></div>
+          <h3>Corporate Launch </h3>
+          <p>Annual days, launches, festive décor, stage production, and AV coordination.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="cta">
+    <div class="container" style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+      <h2>Ready to plan your event?</h2>
+      <p class="lead">Tell us your date, city, and budget range — we’ll craft the magic.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="booking.html">Book Now</a>
+        <a class="btn btn-outline" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer>
+    © <span id="year"></span> Nagpure Decor & Events •
+    <a href="mailto:krishnanagpure363@gmail.com">krishnanagpure363@gmail.com • </a> 
+    <a href="https://wa.me/919322892619" target="_blank" rel="noopener">WhatsApp Us •</a>
+    <a href="https://www.instagram.com/stacked.io" target="_blank" rel="noopener">  Designed By Stacked.io •</a>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
